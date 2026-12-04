@@ -1,0 +1,96 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Shivang's Build Log</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: ledger header, milestone strip, filterable month-by-month day grid, screenshot viewer */
+:root{--bg:#f3f5f8;--panel:#fff;--fg:#131a24;--mute:#586476;--line:#d8dee7;--accent:#1f5fd0;--on:#fff;
+--d:"Space Grotesk",system-ui,sans-serif;--b:Inter,system-ui,sans-serif;--m:"JetBrains Mono",ui-monospace,monospace}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0c1016;--panel:#141a23;--fg:#e8edf5;--mute:#93a0b4;--line:#252e3c;--accent:#6ea8ff;--on:#08111f;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0c1016;--panel:#141a23;--fg:#e8edf5;--mute:#93a0b4;--line:#252e3c;--accent:#6ea8ff;--on:#08111f;color-scheme:dark}
+*{box-sizing:border-box}body{background:var(--bg);color:var(--fg);font:15px/1.6 var(--b);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+main{max-width:960px;margin:0 auto;padding-block:40px 64px}
+h1,h2,h3{font-family:var(--d);line-height:1.1;margin:0;text-wrap:balance}h1{font-size:clamp(2.2rem,7vw,4rem);letter-spacing:-.02em}h2{font-size:1.4rem;margin:48px 0 14px}
+h3{font-size:1rem;margin:22px 0 10px;color:var(--mute)}p{max-width:62ch;margin:12px 0}a{color:var(--accent)}
+.handle{font:600 13px var(--m);color:var(--accent);margin:0 0 10px}
+.stats{display:flex;flex-wrap:wrap;gap:12px 36px;border-block:1px solid var(--line);padding-block:16px;margin-top:24px}
+.stats b{display:block;font:600 1.5rem var(--m)}.stats span{color:var(--mute);font-size:13px}
+.miles{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
+button{font:inherit;color:inherit;background:var(--panel);border:1px solid var(--line);border-radius:6px;cursor:pointer}
+button:hover{border-color:var(--accent)}:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.miles button{text-align:left;padding:12px}.miles b{display:block;font:600 12px var(--m);color:var(--accent)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips button{padding:6px 12px;font-size:13px}.chips [aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--on)}
+input{width:100%;margin:12px 0 4px;padding:10px 12px;font:inherit;color:inherit;background:var(--panel);border:1px solid var(--line);border-radius:6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(68px,1fr));gap:6px}
+.grid button{padding:8px 4px;font:600 1.05rem var(--m)}.grid small{display:block;font:400 11px var(--b);color:var(--mute)}
+.note{color:var(--mute)}
+dialog{width:min(940px,calc(100% - 24px));max-height:92vh;padding:16px;background:var(--panel);color:var(--fg);border:1px solid var(--line);border-radius:10px}
+dialog::backdrop{background:rgb(0 0 0/.75)}dialog img{display:block;width:100%;height:auto;background:#000;border-radius:6px;margin-block:12px}
+.shot{overflow:auto}.shot img{cursor:zoom-in}.shot img.z{width:200%;max-width:none;cursor:zoom-out}
+@media(max-width:560px){.bar h3{flex-basis:100%}}
+.bar{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.bar h3{margin:0 auto 0 0;color:var(--fg)}.bar button{padding:6px 14px}
+</style>
+<main>
+<p class="handle">@TumharaRelative on X</p>
+<h1>Shivang's Build Log</h1>
+<p>My X account (@TumharaRelative) was suddenly suspended for alleged inauthentic behavior. I hadn't engaged in spam, automation or artificial engagement. I appealed, but X rejected it. Their email asked me to follow on-screen instructions, yet no restoration option was available. I lost access to my 117-day learning journey, but I'm not giving up on the journey itself. I have another account, and I'm continuing my journey there. This website is proof of my "Build &amp; Learn in Public" series.</p>
+<p><a href="https://x.com/Shivang47807875" target="_blank" rel="noopener">Follow my current account: @Shivang47807875</a></p>
+<div class="stats" id="stats"></div>
+<h2>Milestones</h2><div class="miles" id="miles"></div>
+<h2>Every day</h2>
+<div class="chips" id="chips"></div>
+<input id="q" type="search" placeholder="Search posts, e.g. flexbox, Codeforces, exam" aria-label="Search posts">
+<p class="note" id="count" aria-live="polite"></p>
+<div id="months"></div>
+<h2>The journey continues</h2>
+<p id="next">From Day 117, I'm posting on a new account.</p>
+<h2>About this proof</h2>
+<p class="note">The images are screenshots of my own posts. Dates, likes and view counts appear as they did when captured. Search and topic filters use text read automatically from the images, so they can miss things. The screenshot is the record.</p>
+</main>
+<dialog id="v" aria-labelledby="vt">
+<div class="bar"><h3 id="vt"></h3><button id="prev">Previous</button><button id="nxt">Next</button><button id="x">Close</button></div>
+<div class="shot"><img id="vi" alt="" title="Tap to zoom"></div><div class="note" id="vg"></div>
+</dialog>
+<script src="data.js"></script>
+<script>
+// Paste your new account link here, e.g. "https://x.com/yourhandle"
+const NEW_ACCOUNT_URL = "https://x.com/Shivang47807875";
+const TOPICS={all:"All",web:"Web dev",dsa:"DSA and CP",ml:"Machine learning",cs:"CS and maths",code:"C++ and Python",college:"College"};
+const MILES=[[0,"The goal is set"],[26,"CSS done, JavaScript begins"],[42,"Machine Learning exam"],[54,"NPTEL ML result: 86%"],[62,"Mid-sems over"],[66,"DSA starts"],[100,"Day 100"],[105,"CP-31 sheet begins"],[111,"First Codeforces contest"]];
+const $=id=>document.getElementById(id),el=(t,h)=>{const e=document.createElement(t);if(h!==undefined)e.innerHTML=h;return e};
+const fmt=(d,o)=>new Date(d+"T00:00:00").toLocaleDateString("en-IN",o);
+const short=d=>fmt(d,{day:"numeric",month:"short"});
+let topic="all",list=POSTS,cur=0;
+const last=POSTS[POSTS.length-1];
+$("stats").innerHTML=[[POSTS.length,"posts, Day 0 to "+last.day],[short(POSTS[0].date),"first post, 2026"],[short(last.date),"latest in this archive"],[POSTS.filter(p=>p.tags.includes("dsa")).length,"days mentioning DSA or CP"]].map(([a,b])=>`<div><b>${a}</b><span>${b}</span></div>`).join("");
+MILES.forEach(([d,t])=>{const b=el("button",`<b>Day ${d}</b>${t}`);b.onclick=()=>open(d,POSTS);$("miles").append(b)});
+Object.entries(TOPICS).forEach(([k,v])=>{const b=el("button",v);b.dataset.k=k;b.onclick=()=>{topic=k;render()};$("chips").append(b)});
+function render(){
+  const q=$("q").value.trim().toLowerCase();
+  list=POSTS.filter(p=>(topic==="all"||p.tags.includes(topic))&&(!q||p.text.toLowerCase().includes(q)));
+  [...$("chips").children].forEach(b=>b.setAttribute("aria-pressed",b.dataset.k===topic));
+  $("count").textContent=list.length?`Showing ${list.length} of ${POSTS.length} posts`:"No posts match. Try another word or choose All.";
+  $("months").replaceChildren();let m="",g;
+  list.forEach(p=>{const k=fmt(p.date,{month:"long",year:"numeric"});
+    if(k!==m){m=k;g=el("div");g.className="grid";$("months").append(el("h3",k),g)}
+    const b=el("button",`${p.day}<small>${short(p.date)}</small>`);b.setAttribute("aria-label",`Day ${p.day}, ${short(p.date)}`);b.onclick=()=>open(p.day,list);g.append(b)});
+}
+let nav=POSTS;
+function show(){const p=nav[cur];$("vt").textContent=`Day ${p.day} · ${fmt(p.date,{day:"numeric",month:"short",year:"numeric"})}`;
+  $("vi").className="";$("vi").src=p.img;$("vi").alt=p.text;$("vg").textContent=p.tags.map(t=>TOPICS[t]).join(" · ");
+  $("prev").disabled=cur===0;$("nxt").disabled=cur===nav.length-1;
+  try{history.replaceState(null,"","#day-"+p.day)}catch(e){}}
+function open(day,from){nav=from;cur=Math.max(0,nav.findIndex(p=>p.day===day));show();if(!$("v").open)$("v").showModal()}
+const step=n=>{if(nav[cur+n]){cur+=n;show()}};
+$("prev").onclick=()=>step(-1);$("nxt").onclick=()=>step(1);$("x").onclick=()=>$("v").close();
+$("v").onclick=e=>{if(e.target===$("v"))$("v").close()};
+$("v").onclose=()=>{try{history.replaceState(null,"",location.pathname+location.search)}catch(e){}};
+addEventListener("keydown",e=>{if($("v").open){if(e.key==="ArrowLeft")step(-1);if(e.key==="ArrowRight")step(1)}});
+$("q").oninput=render;$("vi").onclick=()=>$("vi").classList.toggle("z");
+if(NEW_ACCOUNT_URL){const a=el("a","Follow the new account");a.href=NEW_ACCOUNT_URL;a.target="_blank";a.rel="noopener";$("next").append(" ",a)}
+render();
+function fromHash(){const m=location.hash.match(/^#day-(\d+)$/);if(m&&POSTS.some(p=>p.day===+m[1]))open(+m[1],POSTS)}
+addEventListener("hashchange",fromHash);fromHash();
+</script>
+
+</body></html>
