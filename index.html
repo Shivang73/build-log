@@ -1,4 +1,9 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>body{margin:0}</style>
 <title>Shivang's Build Log</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;600&display=swap">
@@ -30,11 +35,13 @@ dialog::backdrop{background:rgb(0 0 0/.75)}dialog img{display:block;width:100%;h
 @media(max-width:560px){.bar h3{flex-basis:100%}}
 .bar{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.bar h3{margin:0 auto 0 0;color:var(--fg)}.bar button{padding:6px 14px}
 </style>
+</head>
+<body>
 <main>
 <p class="handle">@TumharaRelative on X</p>
 <h1>Shivang's Build Log</h1>
 <p>My X account (@TumharaRelative) was suddenly suspended for alleged inauthentic behavior. I hadn't engaged in spam, automation or artificial engagement. I appealed, but X rejected it. Their email asked me to follow on-screen instructions, yet no restoration option was available. I lost access to my 117-day learning journey, but I'm not giving up on the journey itself. I have another account, and I'm continuing my journey there. This website is proof of my "Build &amp; Learn in Public" series.</p>
-<p><a href="https://x.com/Shivang47807875" target="_blank" rel="noopener">Follow my current account: @Shivang47807875</a></p>
+<p><a href="https://x.com/AlgorithmDies" target="_blank" rel="noopener">Follow my current account: @AlgorithmDies</a></p>
 <div class="stats" id="stats"></div>
 <h2>Milestones</h2><div class="miles" id="miles"></div>
 <h2>Every day</h2>
@@ -54,7 +61,7 @@ dialog::backdrop{background:rgb(0 0 0/.75)}dialog img{display:block;width:100%;h
 <script src="data.js"></script>
 <script>
 // Paste your new account link here, e.g. "https://x.com/yourhandle"
-const NEW_ACCOUNT_URL = "https://x.com/Shivang47807875";
+const NEW_ACCOUNT_URL = "https://x.com/AlgorithmDies";
 const TOPICS={all:"All",web:"Web dev",dsa:"DSA and CP",ml:"Machine learning",cs:"CS and maths",code:"C++ and Python",college:"College"};
 const MILES=[[0,"The goal is set"],[26,"CSS done, JavaScript begins"],[42,"Machine Learning exam"],[54,"NPTEL ML result: 86%"],[62,"Mid-sems over"],[66,"DSA starts"],[100,"Day 100"],[105,"CP-31 sheet begins"],[111,"First Codeforces contest"]];
 const $=id=>document.getElementById(id),el=(t,h)=>{const e=document.createElement(t);if(h!==undefined)e.innerHTML=h;return e};
@@ -92,5 +99,5 @@ render();
 function fromHash(){const m=location.hash.match(/^#day-(\d+)$/);if(m&&POSTS.some(p=>p.day===+m[1]))open(+m[1],POSTS)}
 addEventListener("hashchange",fromHash);fromHash();
 </script>
-
-</body></html>
+</body>
+</html>
